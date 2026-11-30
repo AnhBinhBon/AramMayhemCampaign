@@ -17,3 +17,13 @@ enum ItemTier {
 @export var modifiers: Array[StatModifier] = []
 @export var passive_effect: AugmentEffect = null
 
+
+func get_tier_color() -> Color:
+	match tier:
+		ItemTier.RARE:
+			return Color(0.30, 0.65, 1.0, 1.0)
+		ItemTier.LEGENDARY:
+			return Color(1.0, 0.65, 0.15, 1.0)
+		_:
+			return Color(0.85, 0.90, 0.95, 1.0)
+
